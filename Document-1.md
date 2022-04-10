@@ -9,4 +9,20 @@
 
 ### 2.3 Human interface requirements
 
+## 3. Functions
+### 3.1 Data flow diagram
+
+### 3.2 Function descriptions
+
+a. Input
+
+b. Calculate
+
+c. Memory operations 
+
+d. Output
+
+## 4. General design outline
+
+
 
