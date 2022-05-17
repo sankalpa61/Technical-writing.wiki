@@ -4,6 +4,11 @@
 ## 2. Interface and environmental requirements
 
 ### 2.1 Hardware and software requirements
+* Hardware requirements
+1. 
+2.
+
+* Software requirements
 
 ### 2.2 External databases and files
 
