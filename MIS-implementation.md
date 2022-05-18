@@ -51,5 +51,5 @@ The different entities and attributes that can be identified in case of the stud
 ## Description
 Each of the entities under the student enrolment system are to be stored into different tables within the database system. Each of the tables defined within tables include entities and attributes which consist of combination of the Primary and unique keys. Entities are binded with one another through the use of foreign keys which are shown in the following sections explaining the database design. 
 # ii) ER diagram
-
+![ER](https://github.com/sankalpa61/Techical-writing/blob/main/ER.jpg)
 #
