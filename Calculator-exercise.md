@@ -1,7 +1,7 @@
-# Calculator application:
+# Calculator application: 
 ## Use of calculator application
 -  You can use the calculator application  when there are multiple products with different prices
-- The calculator application helps in performing mathematical operations quickly
+- The calculator application helps in performing mathematical operations quickly ![Guide](https://cdn.pixabay.com/photo/2021/07/27/13/58/grandma-6496928_960_720.png)
 ## Summing up the price of Coffee and sandwich
 - Go to the app home page on your mobile 
 - Search and click on the Calculator application
