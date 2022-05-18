@@ -61,5 +61,73 @@ Each of the entities under the student enrolment system is to be stored in diffe
 # ii) ER diagram
 ![ER](https://github.com/sankalpa61/Techical-writing/blob/main/ER.jpg)
 # 5. File system or database: Relational database design
+![RD](https://github.com/sankalpa61/Techical-writing/blob/main/RD.jpg)
+# Requirements:
+* Students' access to Enrolment details, payment details, course details, subject time and subject electives details  
+* Authenticated access of program directors and enrolment officers for altering the student data according to requirements 
+* Alteration of timetables by timetable managers in ABC University with access to all student details, course details  and payment details 
+* Entering of reports changes by the administrators using the enrolment system interface by  enrolment officers and program directors
+# Data tables 
+The data tables included in the database design of the student enrolment system for ABC University include tables named:
+* Student details 
+* Course details 
+* Enrolment details 
+* Reports 
+* Login details 
+* Timetable details 
+* Subject details 
+## The columns are under each of the tables can be identified as follows:
+* Fees details
+o	ID (Primary Key)
+o	Course_ID
+o	Enrolment_type
+o	Student_Name
+o	Fees_status
+o	Student_Email 
+* Student details 
+o	Student_ID
+o	Student_name
+o	Contact
+o	Email
+o	Course_ID
+* Course details 
+o	Course_ID (Primary Key)
+o	Enrolment_fees
+o	Course_Subjects
+o	Student_ID
+o	Fees_status
+* Enrolment details 
+o	Enrolment_ID (Primary Key)
+o	Student_ID
+o	Course_ID
+o	Enrolment_type
+o	Enrolment_fees
+* Reports 
+o	Admin_ID (Primary Key)
+o	User_ID
+o	User_Name
+o	Report_type
+o	Notification_ID
+o	Course_ID
+* Login details 
+o	Login_ID (Primary Key)
+o	Student_ID
+o	Password
+o	Login Username
+o	Course_ID
+### Timetable details 
+* Subject_ID (Primary Key)
+* Subject_time
+* Student_ID
+* Course_ID
+### Subject details 
+* Campus_ID (Primary Key)
+* Course_ID
+* Subject_ID
+* Student_ID
+* Subject_time
+* Subject_name
+The Accessibility and authentication functions are related to the login details, reporting and timetable maintenance tables and user interfaces are differentiated for students and administrators including enrolment officers and program directors. The student identification number acts as a foreign key in many of the tables which relate to and define the information flow between the concern tables. 
+
 
 
