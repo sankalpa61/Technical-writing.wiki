@@ -77,44 +77,44 @@ The data tables included in the database design of the student enrolment system 
 * Timetable details 
 * Subject details 
 ## The columns are under each of the tables can be identified as follows:
-* Fees details
-o	ID (Primary Key)
-o	Course_ID
-o	Enrolment_type
-o	Student_Name
-o	Fees_status
-o	Student_Email 
-* Student details 
-o	Student_ID
-o	Student_name
-o	Contact
-o	Email
-o	Course_ID
-* Course details 
-o	Course_ID (Primary Key)
-o	Enrolment_fees
-o	Course_Subjects
-o	Student_ID
-o	Fees_status
-* Enrolment details 
-o	Enrolment_ID (Primary Key)
-o	Student_ID
-o	Course_ID
-o	Enrolment_type
-o	Enrolment_fees
-* Reports 
-o	Admin_ID (Primary Key)
-o	User_ID
-o	User_Name
-o	Report_type
-o	Notification_ID
-o	Course_ID
-* Login details 
-o	Login_ID (Primary Key)
-o	Student_ID
-o	Password
-o	Login Username
-o	Course_ID
+### Fees details
+ID (Primary Key)
+Course_ID
+Enrolment_type
+Student_Name
+Fees_status
+Student_Email 
+### Student details 
+* Student_ID
+* Student_name
+* Contact
+* Email
+* Course_ID
+### Course details 
+* Course_ID (Primary Key)
+* Enrolment_fees
+* Course_Subjects
+* Student_ID
+* Fees_status
+### Enrolment details 
+* Enrolment_ID (Primary Key)
+* Student_ID
+* Course_ID
+* Enrolment_type
+* Enrolment_fees
+### Reports 
+* Admin_ID (Primary Key)
+* User_ID
+* User_Name
+* Report_type
+* Notification_ID
+* Course_ID
+### Login details 
+* Login_ID (Primary Key)
+* Student_ID
+* Password
+* Login Username
+* Course_ID
 ### Timetable details 
 * Subject_ID (Primary Key)
 * Subject_time
@@ -127,6 +127,7 @@ o	Course_ID
 * Student_ID
 * Subject_time
 * Subject_name
+
 The Accessibility and authentication functions are related to the login details, reporting and timetable maintenance tables and user interfaces are differentiated for students and administrators including enrolment officers and program directors. The student identification number acts as a foreign key in many of the tables which relate to and define the information flow between the concern tables. 
 
 
