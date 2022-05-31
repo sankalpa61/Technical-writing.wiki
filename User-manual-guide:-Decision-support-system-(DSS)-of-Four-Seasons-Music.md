@@ -5,13 +5,18 @@ Version 1.0
 ## This user manual is not for Retail Sale. 
 26-04-2022
 ## Edition Notice
+
 The Four Seasons Music Decision Support System
+
 Copyright © 2022 Valkyries Technology (Australia) Pty Ltd
+
 Additional owners of copyright are acknowledged on the acknowledgments page.
 Every effort has been made to trace and acknowledge copyrighted material. The authors and publishers tender their apologies should any infringement have occurred
 
 ## Reproduction and communication for educational purposes
-The Australian Copyright Act 1968 (the Act) allows a maximum of one chapter or 10% of the pages of this work, whichever is greater, to be reproduced and/or communicated by any educational institution for its educational purposes provided that the institution (or the body administrates it) has sent a Statutory Educational notice to Copyright Agency Limited (CAL) and been granted a license. For details of statutory educational and other copyright licenses contact: Copyright Agency Limited, Level 15, 233 Castlereagh Street, Sydney NSW 2000
+The Australian Copyright Act 1968 (the Act) allows a maximum of one chapter or 10% of the pages of this work, whichever is greater, to be reproduced and/or communicated by any educational institution for its educational purposes provided that the institution (or the body administrates it) has sent a Statutory Educational notice to Copyright Agency Limited (CAL) and been granted a license. For details of statutory educational and other copyright licenses contact: 
+Copyright Agency Limited, Level 15, 233 Castlereagh Street, Sydney NSW 2000
+
 Telephone: (02) 9394 7600. Website: www.copyright.com.au
 
 ## Reproduction and communication for other purposes
@@ -68,12 +73,17 @@ Figure 1: Uses of the DSS: Key features tree diagram
 •	Microsoft Office suite (MS Excel 365)
 ### Instructions to Obtain Help
 For any kind of user assistance from the developers company Valkyries technologies, the following Information can be helpful:
+
 Valkyries Technologies 
 14 Freyja Walk
 Toowoomba QLD 4350
+
 Call
+
 Ph: (07) 3628 6794 
+
 Write to
+
 Email: [enquiries@valkyriestech.com.au](mailto:enquiries@valkyriestech.com.au)
 ## Precautionary Information 
 Some of the primary precautions involved in the utilization of the decision support system in Four Seasons music include:
@@ -144,6 +154,7 @@ Figure 3: Comparison visualisation of the 8 scenarios
 
 Australian Government, 2022, Australian Intellectual Property laws, 
 Available at: https://www.austrade.gov.au/international/invest/guide-to-investing/running-a-business/understanding-australian-business-regulation/australian-intellectual-property-laws#:~:text=Australia%20has%20a%20well%2Ddeveloped,are%20issued%20and%20protected%20natio
+
 Zhang, J, 2011, "Ethical Issues in Information Systems", International Conference of Information Technology, Computer Engineering and Management Sciences, pp. 321-323.
 
 # Appendices 
