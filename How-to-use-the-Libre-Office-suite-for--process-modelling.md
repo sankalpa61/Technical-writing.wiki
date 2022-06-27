@@ -1,11 +1,9 @@
 #Table of Contents
-
-[Download](https://www.libreoffice.org/download/download/)
+[Download](https://github.com/sankalpa61/Technical-writing/wiki/How-to-use-the-Libre-Office-suite-for--process-modelling/_edit#link-to-download)
 # Using the Libre office suite for business process modelling
 The Libre Office Community version is available free on the company website
 
-## Link to download
-https://www.libreoffice.org/download/download/
+## Link to download https://www.libreoffice.org/download/download/
 
 ![image](https://user-images.githubusercontent.com/42349894/175882010-70b8e7f6-1df2-48df-a7bb-00f3672e7ab8.png)
 
