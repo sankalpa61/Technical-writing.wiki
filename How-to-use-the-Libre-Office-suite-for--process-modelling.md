@@ -1,5 +1,8 @@
+#Table of Contents
+
 # Using the Libre office suite for business process modelling
 The Libre Office Community version is available free on the company website
+
 ## Link to download
 https://www.libreoffice.org/download/download/
 
@@ -10,7 +13,7 @@ You can download  the package according to your system specifications
 After downloading run the **.exe** installation file and the software package  will get installed in your system
 # After opening the suite looks like this
 ![image](https://user-images.githubusercontent.com/42349894/175883715-68dd8943-8538-4933-81c1-4ec6c508c9e1.png)
-
+## Process
 1. In order to start drawing the process model, **"Draw Drawing"**
 ![image](https://user-images.githubusercontent.com/42349894/175950108-6e9611d8-e076-4687-aa62-957181a13868.png)
 2. Next a blank drawing page is opened
