@@ -1,2 +1,3 @@
-Projects by 
+Technical writing samples
+ by 
 Sankalpa Chakraborty
