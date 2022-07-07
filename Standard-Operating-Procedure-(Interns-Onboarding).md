@@ -2,7 +2,7 @@
 
 # SOP: Standard Operating Procedure for onboarding of Interns
 > Through our internships, new graduates and job seekers can access remote work environments and work on real-time projects. Internships have a flexible duration and we offer complete paid internships through institutional talent partners and career consultation companies. Here, we look at the Interns' onboarding operating procedure at Abhyaz. 
-#Types of internship models provided
+# Types of internship models provided
 ***
 |Type of internships | Duration | Payment | Selection Criteria | Access |
 |---------|----------|----------|---------|--------------|
