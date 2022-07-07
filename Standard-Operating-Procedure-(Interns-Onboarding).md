@@ -2,6 +2,8 @@
 
 # SOP: Standard Operating Procedure for onboarding of Interns
 > Through our internships, new graduates and job seekers can access remote work environments and work on real-time projects. Internships have a flexible duration and we offer complete paid internships through institutional talent partners and career consultation companies. Here, we look at the Interns' onboarding operating procedure at Abhyaz. 
+
+> Tools Used: MS PowerPoint, Canva graphics tool
 # Types of internship models provided
 ***
 |Type of internships | Duration | Payment | Selection Criteria | Access |
@@ -10,7 +12,7 @@
 | Project Internship | 6-16 weeks |paid internships are provided| based on portfolio and presentation | Access to Abhyaz community + real-time practical Projects|
 | Consulting Internship | 10 - 24 weeks| paid internships are provided| based on portfolio and presentation |Access to Abhyaz community + real-time practical Projects|
 ***
-![image](https://user-images.githubusercontent.com/42349894/177834706-b968c8ea-cb3e-4a97-a3f5-21fd02c58f3c.png)
+![image](https://user-images.githubusercontent.com/42349894/177842988-7015a9da-fd1c-48c4-81c5-901e0075af32.png)
 ***
 # Step 1: How to apply for our internship
 > * At first interested students and job seekers are contacted either through Institutional TPOs (Talent and Placement Officers) or job websites
