@@ -12,12 +12,14 @@ Safepass is an encrypted password protection application that helps you to keep 
 December 2017
 Published by: Udevs.net
 # Screen shots
-![image](https://user-images.githubusercontent.com/42349894/179342258-9d01d995-b8d6-400d-a4bd-ac859deeba7e.png)
-![image](https://user-images.githubusercontent.com/42349894/179342264-05188545-db1d-4dbe-b75c-2bd63c134831.png)
-![image](https://user-images.githubusercontent.com/42349894/179342268-d82253df-8e64-4b31-b327-d27f431357bb.png)
-![image](https://user-images.githubusercontent.com/42349894/179342271-eeaea075-eb33-41e6-80c1-ae577c8c9076.png)
-![image](https://user-images.githubusercontent.com/42349894/179342273-fbe95efd-c22a-4fab-b24f-517bb4383b83.png)
-![image](https://user-images.githubusercontent.com/42349894/179342274-94024d2d-acd4-4c25-a2fa-3ced04287996.png)
+<img src="https://user-images.githubusercontent.com/42349894/179342258-9d01d995-b8d6-400d-a4bd-ac859deeba7e.png" width="300">
+<img src="https://user-images.githubusercontent.com/42349894/179342264-05188545-db1d-4dbe-b75c-2bd63c134831.png" width="300">
+<img src="https://user-images.githubusercontent.com/42349894/179342268-d82253df-8e64-4b31-b327-d27f431357bb.png" width="300">
+<img src="https://user-images.githubusercontent.com/42349894/179342271-eeaea075-eb33-41e6-80c1-ae577c8c9076.png" width="300">
+<img src="https://user-images.githubusercontent.com/42349894/179342273-fbe95efd-c22a-4fab-b24f-517bb4383b83.png" width="300">
+<img src="https://user-images.githubusercontent.com/42349894/179342274-94024d2d-acd4-4c25-a2fa-3ced04287996.png" width="300">
+***
+
 # Description:
 With millions of smart devices and internet users these days, it is really hard to keep track of all different account passwords. The necessity for more complex passwords has also been rising with the increasing potential of hackers attempting to gain access to personal information. Safepass is the easiest accessible solution for storing passwords with completely no risk of back-end server data being leaked in any way. Our technology ensures that your passwords are encrypted and stationary on your device only providing ultimate security. One can easily store different types of account data using Safepass and secure it with one single master password and fingerprint.
 # Features
