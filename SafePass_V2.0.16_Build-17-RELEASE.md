@@ -1,0 +1,42 @@
+# Safepass: Password security and storage application
+A Client-side encrypted password management app
+***
+![image](https://user-images.githubusercontent.com/42349894/179342154-df34b2bf-29f1-4aaf-bb82-dae4e57f99d3.png)
+
+![image](https://user-images.githubusercontent.com/42349894/179342173-ef5103da-7ae9-42c8-8887-7e087ca15ea6.png)
+![image](https://user-images.githubusercontent.com/42349894/179342163-91c999dc-1ee1-4049-8339-a0971a9d7245.png)
+
+# Short desc:
+Safepass is an encrypted password protection application that helps you to keep track of all your different account credentials on your mobile device.This application has been built with vanilla Java (Back-end), XML and SQLite DB (Front-end). This application brings your necessity to remember all passwords in different accounts down to just ONE!
+# Launch date
+December 2017
+Published by: Udevs.net
+# Screen shots
+
+# Description:
+With millions of smart devices and internet users these days, it is really hard to keep track of all different account passwords. The necessity for more complex passwords has also been rising with the increasing potential of hackers attempting to gain access to personal information. Safepass is the easiest accessible solution for storing passwords with completely no risk of back-end server data being leaked in any way. Our technology ensures that your passwords are encrypted and stationary on your device only providing ultimate security. One can easily store different types of account data using Safepass and secure it with one single master password and fingerprint.
+# Features
+* Encryption is done at the client-end device
+* No sensitive data is being stored on our server
+* The passwords never go out of clients’ devices hence providing ultimate security
+* Protected by AES-256 military-grade encryption at client-end
+* Local classification of data based on the type of accounts
+* Fingerprint and master-key password (two-step) verified
+* Available for free
+# How to use
+The basic process of using the app is simple:
+  
+| Steps | Description |
+| ---| --- |
+| Step 1:| Click on the app icon on your home screen |
+| Step 2:| Create a free account with your credentials |
+| Step 3:| Select the type of account information you want to store among the available options|
+| Step 4:| Enter your data in the fields and click ‘Tick’|
+| Step 5:| Your details are saved|
+| Step 6:| You can access the details by going to the same categories and entering your master password each time|
+
+# Caution
+It is important to understand how developers collect, share, and use your data in order to ensure your safety. Depending on how you use it, where you live, and what age you are, the privacy and security practices may differ. This information is provided by the developer, which may be updated in the future.
+# Repository Link 
+SafePass_V2.0.16_Build 17 RELEASE.apk
+https://github.com/sankalpa61/Technical-writing/blob/2d4d7b0ab47aa992ca047c348896ce76681f902f/SafePass_V2.0.16_Build%2017%20RELEASE.apk
