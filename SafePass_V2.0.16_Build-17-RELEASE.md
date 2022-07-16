@@ -1,7 +1,7 @@
 # Safepass: Password security and storage application
 A Client-side encrypted password management app
 ***
-![image](https://user-images.githubusercontent.com/42349894/179342154-df34b2bf-29f1-4aaf-bb82-dae4e57f99d3.png)
+![image](https://user-images.githubusercontent.com/42349894/179342487-fc93dec8-9aae-4c89-a779-963a7064b5c7.png=250x250)
 
 ![image](https://user-images.githubusercontent.com/42349894/179342173-ef5103da-7ae9-42c8-8887-7e087ca15ea6.png)
 ![image](https://user-images.githubusercontent.com/42349894/179342163-91c999dc-1ee1-4049-8339-a0971a9d7245.png)
