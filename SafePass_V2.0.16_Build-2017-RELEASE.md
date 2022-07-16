@@ -1,13 +1,13 @@
 # Safepass: Password security and storage application
 A Client-side encrypted password management app
 ***
-![image](https://user-images.githubusercontent.com/42349894/179342487-fc93dec8-9aae-4c89-a779-963a7064b5c7.png=250x250)
+> <img src="https://user-images.githubusercontent.com/42349894/179342675-814e1ea5-1e78-4504-92e4-b518a1b6a095.png" width="200">
 
 ![image](https://user-images.githubusercontent.com/42349894/179342173-ef5103da-7ae9-42c8-8887-7e087ca15ea6.png)
 ![image](https://user-images.githubusercontent.com/42349894/179342163-91c999dc-1ee1-4049-8339-a0971a9d7245.png)
 
 # Short desc:
-Safepass is an encrypted password protection application that helps you to keep track of all your different account credentials on your mobile device.This application has been built with vanilla Java (Back-end), XML and SQLite DB (Front-end). This application brings your necessity to remember all passwords in different accounts down to just ONE!
+Safepass is an encrypted password protection application that helps you to keep track of all your different account credentials on>  your mobile device.This application has been built with vanilla Java (Back-end), XML and SQLite DB (Front-end). This application brings your necessity to remember all passwords in different accounts down to just ONE!
 # Launch date
 December 2017
 Published by: Udevs.net
