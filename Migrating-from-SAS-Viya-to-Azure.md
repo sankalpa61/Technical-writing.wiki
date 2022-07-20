@@ -20,4 +20,51 @@ Once the container push is done, we can then move on to the new Azure instance a
 Then we can easily run it after moving the container to the Azure cloud and the whole process can be done in a matter of seconds, as compared to much more amount of time taken without the Azure cloud instance.
 ![image](https://user-images.githubusercontent.com/42349894/180006446-1e01af12-506e-4b62-a3d5-5ff8f5d2a592.png)
 Figure 1: container-based migration approach
-## 
+***
+## Viya QuickStart deployment
+Using the Viya QuickStart template for Azure, connectivity and integration with Azure
+can be achieved as well. The steps in this process include:
+1. Azure preparation
+
+_a. Log in to Azure_
+
+_b. Create a resource group_
+
+_c. Create blob storage_
+
+_d. Generate blob SAS token_
+
+_e. Note blob SAS URL_
+
+2. Execution of Viya QuickStart
+
+_a. Access Azure QuickStart template_
+
+_b. Fill all parameters_
+
+_c. Launch deployment_
+
+3. Monitor deployment
+
+4. Validation
+![image](https://user-images.githubusercontent.com/42349894/180008030-9b589e84-20d4-4494-820b-6456394345dc.png)
+
+Figure 2: QuickStart template-based migration approach
+
+Figure 2 shows the flow between different steps while
+integrating SAS Viya with MS azure using the QuickStart
+template.
+
+***
+
+References:
+
+https://azure.microsoft.com/enin/resources/templates/sas9-4-viya/
+
+https://docs.aws.amazon.com/prescriptiveguidance/latest/migration-sas-viya/steps.html
+
+https://www.zencos.com/blog/migrate-sas-azurecloud/
+
+https://www.youtube.com/watch?v=i8Q5WI5j6Lk
+
+https://www.youtube.com/watch?v=bqyRZG-qRI0
