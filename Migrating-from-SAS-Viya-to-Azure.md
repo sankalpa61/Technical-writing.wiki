@@ -19,3 +19,5 @@ Once the container push is done, we can then move on to the new Azure instance a
 
 Then we can easily run it after moving the container to the Azure cloud and the whole process can be done in a matter of seconds, as compared to much more amount of time taken without the Azure cloud instance.
 ![image](https://user-images.githubusercontent.com/42349894/180006446-1e01af12-506e-4b62-a3d5-5ff8f5d2a592.png)
+Figure 1: container-based migration approach
+## 
