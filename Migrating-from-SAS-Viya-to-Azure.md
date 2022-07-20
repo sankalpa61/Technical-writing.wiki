@@ -9,3 +9,12 @@ The things that you will need for migrating your SAS (codes/data/containers) to 
 * Access to Azure Blob storage
 * Viya software from SAS and SSH key pair
 * Own IP address
+# How to migrate SAS to the Cloud using Azure?
+You can run SAS on Azure architecture directly, either on self-managed virtual machines or by deploying container-based versions using Azure Kubernetes Service (AKS). Alternative to container-based migration, SAS Azure deployments can also be used for using Azure for SAS applications. With the introduction of SAS Viya, the compatibility with the Microsoft Azure systems has increased significantly. A well-defined and easy-to-use set of Microsoft migration tools are available that can transition the application footprint from an on-premises environment to a cloud environment. 
+
+To minimise time consumption in large-scale data analytics, we can run SAS within containers in Azure as it has the capability to take the SAS instance and push it up to a more scalable environment. Figure 1 describes how we can take a SAS container and move it up to the cloud (for example, 2-core to an 8-core Azure instance in the cloud in this case). Doing this is useful since the overall time consumed in the data analytics process can be substantially minimised by around 80%. By containers, we primarily mean docker containers which act as virtual systems packed with all the necessary software required to run the application.
+
+Using SAS in containers (containers with SAS images) enables different beneficial outcomes such as scalability, portability, fewer machine restrictions, efficient resource usage, etc. The most efficient way of running containers in SAS is to first push up the container into the Docker registry (this is called Docker push). This Docker registry can be Azure, Docker hosted, AWS, public or private registry. 
+Once the container push is done, we can then move on to the new Azure instance and Docker pull can be performed from the registry. 
+
+Then we can easily run it after moving the container to the Azure cloud and the whole process can be done in a matter of seconds, as compared to much more amount of time taken without the Azure cloud instance.
